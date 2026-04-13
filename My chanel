@@ -1,0 +1,37 @@
+#EXTM3U
+
+# ================== قنوات رياضية عالمية ==================
+#EXTINF:-1 group-title="BEIN SPORTS" tvg-logo="https://bit.ly/bein_logo", beIN Sports 1 HD
+URL_HERE
+#EXTINF:-1 group-title="BEIN SPORTS", beIN Sports 2 HD
+URL_HERE
+#EXTINF:-1 group-title="BEIN SPORTS", beIN Sports 3 HD
+URL_HERE
+
+# ================== قنوات رياضية - الجزائر ==================
+#EXTINF:-1 group-title="SPORTS ALGERIA", TV6 Algeria (الشبابية)
+URL_HERE
+#EXTINF:-1 group-title="SPORTS ALGERIA", Algeria 1 (الأرضية)
+URL_HERE
+
+# ================== قنوات رياضية - السعودية ==================
+#EXTINF:-1 group-title="SPORTS KSA", SSC News HD
+URL_HERE
+#EXTINF:-1 group-title="SPORTS KSA", KSA Sports 1 HD
+URL_HERE
+
+# ================== قنوات رياضية - مصر ==================
+#EXTINF:-1 group-title="SPORTS EGYPT", ON Time Sports 1
+URL_HERE
+#EXTINF:-1 group-title="SPORTS EGYPT", ON Time Sports 2
+URL_HERE
+
+# ================== قنوات رياضية - المغرب ==================
+#EXTINF:-1 group-title="SPORTS MOROCCO", Arryadia TNT HD
+URL_HERE
+
+# ================== قنوات إخبارية (دائمة العمل) ==================
+#EXTINF:-1 group-title="NEWS", الجزيرة مباشر
+https://live-hls-web-aje.akamaized.net/hls/live/2036571/aje/index.m3u8
+#EXTINF:-1 group-title="NEWS", فرانس 24 العربية
+https://static.france24.com/live/F24_AR_LO_HLS/live_web.m3u8
